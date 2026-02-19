@@ -1,0 +1,2 @@
+- name: Install apps
+hosts: all
