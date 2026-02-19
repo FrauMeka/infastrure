@@ -1,3 +1,2 @@
 # DevOps Infrastructure Project
-Text from branch
-Text from main
+Text fixed after conflict
